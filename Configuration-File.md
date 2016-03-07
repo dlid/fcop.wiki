@@ -1,3 +1,5 @@
+[[Home]] » Configuration File
+
 The FCOP configuration file consists of these elements:
 
 Configuration File Elements
