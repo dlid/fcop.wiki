@@ -13,7 +13,7 @@ The first thing FCOP will do is to enumerate all the local files. A runtime file
 
 # Check folders on FTP Server 
 
-In order to create a complete list of commands FCOP must connect to the FTP server to determine which folders that have to be created.
+In order to create a complete list of commands FCOP must use the resolved target folders in the filecache, connect to the FTP server and determine which folders that have to be created.
 
 # Ask the user to take action
 
