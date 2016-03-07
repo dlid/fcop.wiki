@@ -1,8 +1,12 @@
-This page will describe the steps taken in the FCOP script.
+[[Home]] » Workflow
+
+This page will describe the steps taken in the FCOP script on a high level.
 
 # Generate list of files
 
-1. Create fresh "filecache" - a list of local files and a hash code for each
+The first thing FCOP will do is to enumerate all the local files. A runtime filecache is created - this is a list of local files that should be deployed.
+
+1. Create filecache - an in-memory list of local files and a hash code for each file
 1. If a previous filecache is found (.fcopcache)
    1. Compare filecache and fcopcache to get a list of updated, deleted and new files 
 1. If no .fcopcache is found - use the filelist from the generated filecache
@@ -25,3 +29,4 @@ If no error occurs the newly created "filecache" will be saved into a file in th
 
 ## View commands
 
+...
