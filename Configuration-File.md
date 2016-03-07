@@ -1,7 +1,7 @@
 The FCOP configuration file consists of these elements:
 
 Configuration File Elements
-- [[fcop]] - The root element
+- fcop - The root element
   - [[Source]] - The Source containing files to deploy (Local filesystem only)
   - [[Target]] - The Target for the deploy (FTP)
   - [[Commands]] - Containing the commands to execute during deploy
