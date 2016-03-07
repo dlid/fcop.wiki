@@ -1,3 +1,5 @@
+[[Home]] » Changelog
+
 This is (will be) a summary of releases and changes.
 
 ### V1.0 (2016-03-07)
