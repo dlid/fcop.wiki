@@ -2,12 +2,12 @@ The FCOP configuration file consists of these elements:
 
 Configuration File Elements
 - fcop - The root element
-  - [[Source]] - The Source containing files to deploy (Local filesystem only)
-  - [[Target]] - The Target for the deploy (FTP)
-  - [[Commands]] - Containing the commands to execute during deploy
-    - [[Copy]] - To copy files from the Source to the Target
-      - [[Ignore]] - Ignore files matching a regular expression pattern
-      - [[Rename]] - Rename a file before deploying
+  - [[Source|Configuration File Source Element]] - The Source containing files to deploy (Local filesystem only)
+  - [[Target|Configuration File Target Element]] - The Target for the deploy (FTP)
+  - [[Commands|Configuration File Commands Element]] - Containing the commands to execute during deploy
+    - [[Copy|Configuration File Copy Element]] - To copy files from the Source to the Target
+      - [[Ignore|Configuration File Copy Ignore Element]] - Ignore files matching a regular expression pattern
+      - [[Rename|Configuration File Copy Rename Element]] - Rename a file before deploying
 
 A basic template could look like below.
 
